@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+investment_research.db
+
+node_modules/
+dist/
+.vite/
+coverage/
+
+.superpowers/
+
+.env
+.env.*
+!.env.example
